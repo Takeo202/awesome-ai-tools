@@ -43,6 +43,7 @@
 - [Mirascope](https://github.com/Mirascope/mirascope) - AI engineering framework for building reliable, scalable, and observable AI systems.
 - [BAML](https://github.com/BoundaryML/baml) - Generates structured JSON with fixed structural tokens filled by the library.
 - [SGLang](https://github.com/sgl-project/sglang) - PyTorch-like LLM pipeline optimization framework.
+- [AI JSON Validator, Formatter & Strict Repair Prompt Generator](https://www.aiandia.com/en/applications/validateur-json-ia/) - Free tool to validate and format LLM JSON outputs and generate strict repair prompts.
 
 **[⬆ back to top](#contents)**
 
